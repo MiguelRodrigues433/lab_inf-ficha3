@@ -1,2 +1,2 @@
-Guia de comandos – Lab_Inf LESI
+Guia de comandos de Laboratorios de Informatica
 Miguel Rodrigues
