@@ -2,3 +2,4 @@ Linha de comandos
 pwd - mostra a pasta atual
 ls - lista o conteudo da pasta
 mkdir - cria uma pasta
+cd - muda de pasta
