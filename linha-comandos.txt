@@ -1,0 +1,4 @@
+Linha de comandos
+pwd - mostra a pasta atual
+ls - lista ficheiros
+mkdir - cria uma pasta
