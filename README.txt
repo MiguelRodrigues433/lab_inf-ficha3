@@ -1,2 +1,2 @@
-Guia de comandos do grupo
+Guia de comandos – Lab_Inf LESI
 Miguel Rodrigues
